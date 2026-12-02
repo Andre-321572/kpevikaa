@@ -1,0 +1,15 @@
+{
+    "name": "mawussi/kpevikaa",
+    "description": "pojet de etude pro",
+    "autoload": {
+        "psr-4": {
+            "Mawussi\\Kpevikaa\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mawussi"
+        }
+    ],
+    "require": {}
+}
